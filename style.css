@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: #EFE8DE;
+}
+
+.h2{
+    font-size: 48px;
+    font-weight: 500;
+    text-align: right;
+    font-family: 'Inter', sans-serif;
+    padding: 170px 15px 70px 236px;
+    color: #BCBDBB;
+}
+
+.container{
+    width: 375px;
+    height: 600px;
+    background-color: #17181A;
+    backdrop-filter: blur(20px);
+    margin: 0 auto;
+    position: relative;
+    border-radius: 39px;
+    max-width: 357px;
+    height: 744px;
+    box-shadow: 2px 2px 140px #FF95005C;
+}
+
+.zanovo{
+    padding-top: 45px;
+    padding-left: 34px;
+}
+
+.parent{
+    display: grid;
+    grid-template-columns: 62px 62px 62px 62px;
+    grid-template-rows: 62px 62px 62px 62px 62px;
+    gap: 17px;
+    padding: 59px 33px 34px 40px;
+    position: absolute;
+    bottom: 0;
+}
+
+.znak{
+    color: #D4D4D2;
+    font-weight: 500;
+}
+
+.znak{
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nolik{
+    grid-column: 1/3;
+    grid-row: 5/6;
+    width: 144px;
+    border-radius: 27px;
+}
+
+.oranjeviy{
+    background-color: #FF9500;
+}
+
+.beliy{
+    background-color: #D4D4D2;
+    color: #1C1C1C;
+}
+
+.seriy{
+    background-color: #505050;
+    color: #D4D4D2;
+}
